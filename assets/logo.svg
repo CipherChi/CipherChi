@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Chinonso Ani monogram">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9af5e3"/><stop offset="1" stop-color="#3fb4ea"/>
+    </linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#103447"/><stop offset="1" stop-color="#081a27"/>
+    </linearGradient>
+    <radialGradient id="g"><stop offset="0" stop-color="#45d6c8" stop-opacity=".35"/><stop offset="1" stop-color="#45d6c8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#g)"/>
+  <polygon points="48,6 84.4,27 84.4,69 48,90 11.6,69 11.6,27" fill="url(#f)" stroke="url(#a)" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="48,15 76.6,31.5 76.6,64.5 48,81 19.4,64.5 19.4,31.5" fill="none" stroke="#7cebd5" stroke-opacity=".18" stroke-width="1"/>
+  <path d="M31 64V32L65 64V32" fill="none" stroke="url(#a)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0a1d2b" stroke="#a4f3e1" stroke-width="2.5">
+    <circle cx="31" cy="64" r="4.2"/><circle cx="31" cy="32" r="4.2"/>
+    <circle cx="65" cy="64" r="4.2"/><circle cx="65" cy="32" r="4.2"/>
+  </g>
+  <g fill="#7cebd5">
+    <circle cx="48" cy="6" r="2.2"/><circle cx="84.4" cy="27" r="2.2"/><circle cx="11.6" cy="69" r="2.2"/>
+  </g>
+</svg>

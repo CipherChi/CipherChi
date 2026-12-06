@@ -1,48 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
   <title id="title">Chinonso Ani — cybersecurity and software quality</title>
-  <desc id="desc">A dark navy banner with a cyan network motif and the name Chinonso Ani, CipherChi.</desc>
+  <desc id="desc">A dark navy banner with a cyan network motif, a hexagon N monogram, and the name Chinonso Ani, CipherChi.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07131f"/>
-      <stop offset="0.58" stop-color="#0b2130"/>
-      <stop offset="1" stop-color="#102a38"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07131f"/><stop offset=".58" stop-color="#0b2130"/><stop offset="1" stop-color="#102a38"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cebd5"/><stop offset="1" stop-color="#45bde7"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#37c6c1" stop-opacity=".2"/><stop offset="1" stop-color="#37c6c1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9ad7df" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <linearGradient id="la" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9af5e3"/><stop offset="1" stop-color="#3fb4ea"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7cebd5"/>
-      <stop offset="1" stop-color="#45bde7"/>
+    <linearGradient id="lf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#103447"/><stop offset="1" stop-color="#081a27"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#37c6c1" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#37c6c1" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#9ad7df" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
+    <radialGradient id="lg"><stop offset="0" stop-color="#45d6c8" stop-opacity=".35"/><stop offset="1" stop-color="#45d6c8" stop-opacity="0"/></radialGradient>
   </defs>
   <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
   <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
   <circle cx="1090" cy="170" r="260" fill="url(#glow)"/>
-  <path d="M730 0v360M770 0v360" stroke="#93cbd2" stroke-opacity=".08"/>
+  <path d="M0 336H520l14-26 20 52 22-70 18 44h686" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="1.5" stroke-linejoin="round"/>
   <g fill="none" stroke="url(#accent)" stroke-opacity=".68" stroke-width="2">
     <path d="M824 70 930 117 1050 78 1160 132 1220 82"/>
     <path d="M824 70 860 184 970 226 1050 78M930 117 970 226 1125 250 1160 132 1220 220"/>
     <path d="M860 184 810 285 970 226 1050 300 1125 250 1220 220"/>
   </g>
   <g fill="#a4f3e1" stroke="#0b2130" stroke-width="5">
-    <circle cx="824" cy="70" r="7"/><circle cx="930" cy="117" r="7"/>
-    <circle cx="1050" cy="78" r="7"/><circle cx="1160" cy="132" r="7"/>
-    <circle cx="1220" cy="82" r="7"/><circle cx="860" cy="184" r="7"/>
-    <circle cx="970" cy="226" r="7"/><circle cx="1125" cy="250" r="7"/>
-    <circle cx="1220" cy="220" r="7"/><circle cx="810" cy="285" r="7"/>
-    <circle cx="1050" cy="300" r="7"/>
+    <circle cx="824" cy="70" r="7"/><circle cx="930" cy="117" r="7"/><circle cx="1050" cy="78" r="7"/><circle cx="1160" cy="132" r="7"/><circle cx="1220" cy="82" r="7"/><circle cx="860" cy="184" r="7"/><circle cx="970" cy="226" r="7"/><circle cx="1125" cy="250" r="7"/><circle cx="1220" cy="220" r="7"/><circle cx="810" cy="285" r="7"/><circle cx="1050" cy="300" r="7"/>
   </g>
-  <g transform="translate(76 76)">
-    <rect x="0" y="0" width="68" height="68" rx="18" fill="#0b2633" stroke="#54d9cf" stroke-opacity=".72"/>
-    <path d="M18 46V22h7l19 15V22h7v24h-7L25 31v15z" fill="url(#accent)"/>
+  <g transform="translate(66 46) scale(1.05)">
+    <circle cx="48" cy="48" r="46" fill="url(#lg)"/>
+    <polygon points="48,6 84.4,27 84.4,69 48,90 11.6,69 11.6,27" fill="url(#lf)" stroke="url(#la)" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="48,15 76.6,31.5 76.6,64.5 48,81 19.4,64.5 19.4,31.5" fill="none" stroke="#7cebd5" stroke-opacity=".18" stroke-width="1"/>
+    <path d="M31 64V32L65 64V32" fill="none" stroke="url(#la)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#0a1d2b" stroke="#a4f3e1" stroke-width="2.5">
+      <circle cx="31" cy="64" r="4.2"/><circle cx="31" cy="32" r="4.2"/>
+      <circle cx="65" cy="64" r="4.2"/><circle cx="65" cy="32" r="4.2"/>
+    </g>
+    <g fill="#7cebd5">
+      <circle cx="48" cy="6" r="2.2"/><circle cx="84.4" cy="27" r="2.2"/><circle cx="11.6" cy="69" r="2.2"/>
+    </g>
   </g>
   <text x="76" y="202" fill="#f0f7f8" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-.6">Chinonso Ani</text>
-  <text x="79" y="243" fill="#83e6d6" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3">CIPHERCHI</text>
-  <path d="M79 270h64" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="79" y="307" fill="#b4c8cf" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="1.1">CYBERSECURITY  ·  CTF  ·  SOFTWARE QUALITY</text>
+  <text x="79" y="236" fill="#83e6d6" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3">CIPHERCHI</text>
+  <path d="M79 256h64" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="79" y="288" fill="#b4c8cf" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="1.1">CYBERSECURITY  ·  CTF  ·  SOFTWARE QUALITY</text>
   <text x="1200" y="326" text-anchor="end" fill="#8aa6b0" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.3">ENUGU, NIGERIA</text>
 </svg>
