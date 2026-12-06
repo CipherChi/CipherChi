@@ -6,7 +6,7 @@
 
 ## Profile
 
-BSc Computer Science, University of Nigeria. I work on security tooling and SvelteKit website delivery, and I'm interested in CTFs, QA, and bug testing.
+I work on security tooling and SvelteKit website delivery, and I'm interested in CTFs, QA, and bug testing.
 
 ## Core areas
 
