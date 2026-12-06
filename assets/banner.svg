@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Chinonso Ani — cybersecurity and software quality</title>
+  <desc id="desc">A dark navy banner with a cyan network motif and the name Chinonso Ani, CipherChi.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07131f"/>
+      <stop offset="0.58" stop-color="#0b2130"/>
+      <stop offset="1" stop-color="#102a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cebd5"/>
+      <stop offset="1" stop-color="#45bde7"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#37c6c1" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#37c6c1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9ad7df" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1090" cy="170" r="260" fill="url(#glow)"/>
+  <path d="M730 0v360M770 0v360" stroke="#93cbd2" stroke-opacity=".08"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".68" stroke-width="2">
+    <path d="M824 70 930 117 1050 78 1160 132 1220 82"/>
+    <path d="M824 70 860 184 970 226 1050 78M930 117 970 226 1125 250 1160 132 1220 220"/>
+    <path d="M860 184 810 285 970 226 1050 300 1125 250 1220 220"/>
+  </g>
+  <g fill="#a4f3e1" stroke="#0b2130" stroke-width="5">
+    <circle cx="824" cy="70" r="7"/><circle cx="930" cy="117" r="7"/>
+    <circle cx="1050" cy="78" r="7"/><circle cx="1160" cy="132" r="7"/>
+    <circle cx="1220" cy="82" r="7"/><circle cx="860" cy="184" r="7"/>
+    <circle cx="970" cy="226" r="7"/><circle cx="1125" cy="250" r="7"/>
+    <circle cx="1220" cy="220" r="7"/><circle cx="810" cy="285" r="7"/>
+    <circle cx="1050" cy="300" r="7"/>
+  </g>
+  <g transform="translate(76 76)">
+    <rect x="0" y="0" width="68" height="68" rx="18" fill="#0b2633" stroke="#54d9cf" stroke-opacity=".72"/>
+    <path d="M18 46V22h7l19 15V22h7v24h-7L25 31v15z" fill="url(#accent)"/>
+  </g>
+  <text x="76" y="202" fill="#f0f7f8" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-.6">Chinonso Ani</text>
+  <text x="79" y="243" fill="#83e6d6" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3">CIPHERCHI</text>
+  <path d="M79 270h64" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="79" y="307" fill="#b4c8cf" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="1.1">CYBERSECURITY  ·  CTF  ·  SOFTWARE QUALITY</text>
+  <text x="1200" y="326" text-anchor="end" fill="#8aa6b0" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.3">ENUGU, NIGERIA</text>
+</svg>
