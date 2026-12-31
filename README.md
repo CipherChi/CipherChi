@@ -1,44 +1,67 @@
-![Chinonso Ani profile banner](assets/banner.svg)
+<img src="assets/banner.svg" width="100%" alt="Chinonso Ani, CipherChi. Security, quality, web and mobile. Enugu, Nigeria.">
 
-**Chinonso Ani (CipherChi)** · Enugu, Nigeria
+<p align="center">
+  <strong>I build and test software with security in mind.</strong><br>
+  Security tooling · CTFs · QA and bug testing · Web and mobile apps
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/sabastine-ani-6a8448272/) · [Website](https://www.chinetpulse.com)
+<p align="center">
+  <a href="https://chinetpulse.com">Website</a> ·
+  <a href="https://www.linkedin.com/in/sabastine-ani-6a8448272/">LinkedIn</a> ·
+  <a href="https://x.com/cipherchi">X</a> ·
+  <a href="mailto:cipherchi@proton.me">Email</a>
+</p>
 
-## Profile
+## Featured work
 
-I work on security tooling and SvelteKit website delivery, and I'm interested in CTFs, QA, and bug testing.
+### ChiNeScan
 
-## Core areas
+A local-first security-assessment workstation for code assessment, log analysis, static malware triage, reporting, and evidence management.
 
-| Security | Web & mobile delivery | Platform & tooling |
-| --- | --- | --- |
-| `Python` · `FastAPI` · `Rust` · `Go` | `SvelteKit` · `TypeScript` · `React` · `Flutter` · `Dart` · `Supabase` | `Docker` · `PostgreSQL` · `GitHub Actions` · `Playwright` · `Vite` |
+My role: Primary author and maintainer.
 
-## Featured projects
+Stack: `Python` · `FastAPI` · `React` · `TypeScript` · `Rust` · `SQLite` · `PostgreSQL` · `Docker`
 
-### ChineScan
-
-A local-first security-assessment workstation with authenticated workflows for code assessment, log analysis, static malware triage, and reporting and evidence management.
-
-Known limitations: some host-level isolation (Linux cgroups and Landlock, Windows AppContainer), firewall enforcement, and full crash/restart acceptance still need suitable hosts and privileges. Scanner profiles that depend on an unverified control stay unavailable.
-
-`Python` · `FastAPI` · `React` · `TypeScript` · `Rust` · `SQLite` · `PostgreSQL`
+Limits: Some isolation and firewall checks still need acceptance on suitable Linux and Windows hosts.
 
 [Repository](https://github.com/ChiNetPulse/ChiNeScan)
 
 ### ARTEX
 
-A fork of [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), an autonomous security-testing harness. The documented source base is [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) v0.3.15. Licensed AGPL-3.0, as upstream.
+Forked from [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX); source base [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) v0.3.15, as recorded in [UPSTREAM.md](https://github.com/CipherChi/ARTEX/blob/main/UPSTREAM.md). The core application is not my work.
 
-`Go` · `Docker` · `Docker Compose` · `Node.js` · `Playwright`
+My role: Added a source-built Docker image and Compose packaging with a loopback-bound console, unpublished proxy port, pinned base images, and build checks.
 
-My changes add a source-built container image and Compose deployment, bind the console to loopback, leave the proxy port unpublished, pin base images, and add build checks.
+Stack: `Go` · `Docker Compose` · `PostgreSQL`
 
-The container still runs as root with Docker's default capabilities, so this is not a least-privilege runtime.
+Limits: The container still runs as root, so it is not a least-privilege runtime.
 
-[Repository](https://github.com/CipherChi/ARTEX) · [Change set](https://github.com/CipherChi/ARTEX/commit/f7c7772faf612b6c854a8ac1f1e04975a1f05750)
+[Repository](https://github.com/CipherChi/ARTEX) · [Dockerfile](https://github.com/CipherChi/ARTEX/blob/main/Dockerfile.safe) · [Compose config](https://github.com/CipherChi/ARTEX/blob/main/docker-compose.safe.yml) · [AGPL-3.0 license](https://github.com/CipherChi/ARTEX/blob/main/LICENSE)
 
-## Selected experience
+### ChiNetPulse
 
-- Contributed to website delivery for a SvelteKit site with a protected admin area, Supabase integration, tests, and CI.
-- Contributed to a second SvelteKit website with smoke checks, accessibility and security workflows, and build checks. Its API and deployment are planned and have not been built.
+A portfolio site presenting security research and software-development work.
+
+My role: Primary author and maintainer.
+
+Stack: `SvelteKit` · `TypeScript` · `Supabase` · `Playwright`
+
+[Website](https://chinetpulse.com)
+
+## Tech stack
+
+**Languages:** `Python` · `TypeScript` · `JavaScript` · `Rust` · `Dart`
+
+**Web and mobile:** `React` · `Next.js` · `SvelteKit` · `Flutter` · `Vite` · `Tailwind CSS`
+
+**Backend:** `FastAPI` · `Flask` · `Express` · `Axum`
+
+**Data:** `PostgreSQL` · `SQLite` · `Supabase` · `Prisma` · `Redis` · `Firebase`
+
+**Testing:** `Playwright` · `Vitest` · `Jest`
+
+**DevOps and platforms:** `Docker` · `GitHub Actions` · `GitLab CI` · `Vercel`
+
+## Current focus
+
+Security tooling, CTF practice, software testing, and dependable web and mobile apps.
